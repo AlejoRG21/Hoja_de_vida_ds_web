@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    color: aliceblue;
+      background: linear-gradient(#1A402F, #1A3E40, #1A2B40);
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+}
+
+.foto img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    border: 3px solid #1e1e1e
+}
+
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+h3 {
+    margin-top: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
